@@ -1,0 +1,16 @@
+{
+  "latest_version_code": 20,
+  "latest_version_name": "1.1.18",
+  "min_native_version_code": 20,
+  "vendor_asset": "assets/vendor-CX6W_ydw.js",
+  "download_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-v1.1.18.apk",
+  "patch_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-patch-v1.1.18.zip",
+  "delta_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-delta-v1.1.18.zip",
+  "apk_size_bytes": 7388522,
+  "patch_size_bytes": 139978,
+  "delta_size_bytes": 55451,
+  "changelog": [
+    "نقل التحقق من التحديثات وتحميل الإصدارات إلى المستودع العام المخصص للتنزيلات مع الحفاظ على خصوصية الشيفرة المصدرية",
+    "الحفاظ الكامل على نفس التوقيع الرسمي ومعرف الحزمة (com.redfox.elmoshaf) وسلاسة التحديثات التلقائية"
+  ]
+}
