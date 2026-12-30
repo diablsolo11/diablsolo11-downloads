@@ -1,16 +1,16 @@
 {
-  "latest_version_code": 23,
-  "latest_version_name": "1.1.21",
-  "min_native_version_code": 23,
+  "latest_version_code": 24,
+  "latest_version_name": "1.1.22",
+  "min_native_version_code": 24,
   "vendor_asset": "assets/vendor-CX6W_ydw.js",
-  "download_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.21/EL-MOSHAF-v1.1.21.apk",
-  "patch_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.21/EL-MOSHAF-patch-v1.1.21.zip",
-  "delta_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.21/EL-MOSHAF-delta-v1.1.21.zip",
-  "apk_size_bytes": 7389348,
-  "patch_size_bytes": 140450,
-  "delta_size_bytes": 55923,
+  "download_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.22/EL-MOSHAF-v1.1.22.apk",
+  "patch_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.22/EL-MOSHAF-patch-v1.1.22.zip",
+  "delta_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.22/EL-MOSHAF-delta-v1.1.22.zip",
+  "apk_size_bytes": 7389867,
+  "patch_size_bytes": 140542,
+  "delta_size_bytes": 56015,
   "changelog": [
-    "تعزيز فحص صلاحيات RELEASE_TOKEN والتحقق من رفع ملف APK وتحديث el-moshaf/version.json تلقائياً",
-    "إضافة رسائل خطأ وتشخيص واضحة بالعربية عند تعذر جلب version.json أو مقارنة رقم الإصدار أو تنزيل وتثبيت التحديث"
+    "مزامنة ملفي التحديث el-moshaf/version.json و EL-MOSHAF-version.json معاً حتى تصل التحديثات تلقائياً لكل الإصدارات المثبتة",
+    "إصلاح إعادة تحميل التحديث الفوري داخل التطبيق (OTA) بعد التنزيل لمنع توقف شريط التقدم عند 100%"
   ]
 }
