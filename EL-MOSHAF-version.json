@@ -1,16 +1,17 @@
 {
-  "latest_version_code": 20,
-  "latest_version_name": "1.1.18",
+  "latest_version_code": 21,
+  "latest_version_name": "1.1.19",
   "min_native_version_code": 20,
   "vendor_asset": "assets/vendor-CX6W_ydw.js",
-  "download_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-v1.1.18.apk",
-  "patch_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-patch-v1.1.18.zip",
-  "delta_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.18/EL-MOSHAF-delta-v1.1.18.zip",
-  "apk_size_bytes": 7388522,
-  "patch_size_bytes": 139978,
-  "delta_size_bytes": 55451,
+  "download_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.19/EL-MOSHAF-v1.1.19.apk",
+  "patch_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.19/EL-MOSHAF-patch-v1.1.19.zip",
+  "delta_url": "https://github.com/diablsolo11/diablsolo11-downloads/releases/download/el-moshaf-v1.1.19/EL-MOSHAF-delta-v1.1.19.zip",
+  "apk_size_bytes": 7389131,
+  "patch_size_bytes": 140585,
+  "delta_size_bytes": 56058,
   "changelog": [
-    "نقل التحقق من التحديثات وتحميل الإصدارات إلى المستودع العام المخصص للتنزيلات مع الحفاظ على خصوصية الشيفرة المصدرية",
-    "الحفاظ الكامل على نفس التوقيع الرسمي ومعرف الحزمة (com.redfox.elmoshaf) وسلاسة التحديثات التلقائية"
+    "تسريع تقليب صفحات المصحف بسلاسة 60 إطارا عبر تحريك GPU مباشر بدون إعادة تصيير أثناء السحب",
+    "تحميل مسبق لخط المصحف وحفظ مقاسات الصفحات في الذاكرة لتجنب أي تأخير أو وميض عند الانتقال",
+    "عزل إعادة تصيير الصفحات والقوائم وتفعيل التمرير السلس والاستجابة الفورية للأزرار باللمس"
   ]
 }
